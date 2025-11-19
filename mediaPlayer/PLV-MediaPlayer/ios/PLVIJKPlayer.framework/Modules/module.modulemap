@@ -1,0 +1,6 @@
+framework module PLVIJKPlayer {
+  umbrella header "PLVIJKPlayer.h"
+  export *
+
+  module * { export * }
+}

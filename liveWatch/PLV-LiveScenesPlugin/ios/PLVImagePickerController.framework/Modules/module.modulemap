@@ -1,0 +1,6 @@
+framework module PLVImagePickerController {
+  umbrella header "PLVImagePickerController-umbrella.h"
+
+  export *
+  module * { export * }
+}

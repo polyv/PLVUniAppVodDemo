@@ -1,0 +1,6 @@
+framework module PLVFDB {
+  umbrella header "PLVFDB-umbrella.h"
+
+  export *
+  module * { export * }
+}

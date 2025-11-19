@@ -1,0 +1,11 @@
+framework module PLVStarscream {
+  umbrella header "PLVStarscream-umbrella.h"
+
+  export *
+  module * { export * }
+}
+
+module PLVStarscream.Swift {
+  header "PLVStarscream-Swift.h"
+  requires objc
+}

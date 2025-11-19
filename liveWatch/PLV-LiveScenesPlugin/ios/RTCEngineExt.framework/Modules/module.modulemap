@@ -1,0 +1,6 @@
+framework module RTCEngineExt {
+  umbrella header "RTCEngineExt.h"
+
+  export *
+  module * { export * }
+}

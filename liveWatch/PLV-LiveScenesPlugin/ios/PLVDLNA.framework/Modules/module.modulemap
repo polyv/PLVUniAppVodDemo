@@ -1,0 +1,6 @@
+framework module PLVDLNA {
+  umbrella header "PLVDLNA.h"
+  export *
+
+  module * { export * }
+}

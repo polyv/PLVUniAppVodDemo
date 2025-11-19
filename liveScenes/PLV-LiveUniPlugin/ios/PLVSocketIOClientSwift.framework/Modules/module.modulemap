@@ -1,0 +1,11 @@
+framework module PLVSocketIOClientSwift {
+  umbrella header "PLVSocketIOClientSwift-umbrella.h"
+
+  export *
+  module * { export * }
+}
+
+module PLVSocketIOClientSwift.Swift {
+  header "PLVSocketIOClientSwift-Swift.h"
+  requires objc
+}

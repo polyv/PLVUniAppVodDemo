@@ -1,0 +1,49 @@
+{
+    "name": "Polyv底层播放器（集成点直播插件必须）",
+    "id": "PLV-MediaPlayer",
+    "version": "0.4.1",
+    "description": "该插件封装了保利威底层播放器，是云直播和云点播插件必须的附属插件",
+    "_dp_type": "nativeplugin",
+    "_dp_nativeplugin": {
+        "android": {
+            "plugins": [
+                {
+                    "type": "module",
+                    "name": "PLV-MediaPlayer-TestModule",
+                    "class": "com.easefun.plvvod.PolyvTestModule"
+                }
+            ],
+            "integrateType": "aar",
+            "compileOptions": {
+                "sourceCompatibility": "1.8",
+                "targetCompatibility": "1.8"
+            },
+            "abis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86"
+            ],
+            "minSdkVersion": "21"
+        },
+        "ios": {
+            "plugins": [
+                {
+                    "type": "module",
+                    "name": "PLV-MediaPlayer-TestModule",
+                    "class": "PLVMediaPlayerTestModule"
+                }
+            ],
+            "frameworks": [
+                "PLVIJKPlayer.framework"
+            ],
+            "embedFrameworks": [
+                "PLVIJKPlayer.framework"
+            ],
+            "integrateType": "framework",
+            "deploymentTarget": "9.0",
+            "validArchitectures": [
+                "arm64"
+            ]
+        }
+    }
+}
